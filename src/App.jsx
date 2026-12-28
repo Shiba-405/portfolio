@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, Code2, Sparkles, ArrowRight, Terminal, Award, Briefcase, GraduationCap } from 'lucide-react'
+import { Mail, Phone, MapPin, Code2, Sparkles, ArrowRight, Terminal, Award, Briefcase, GraduationCap, Download } from 'lucide-react'
 
 const EXPERIENCE = [
   {
@@ -45,36 +45,42 @@ const EXPERIENCE = [
 const PROJECTS = [
   {
     title: 'Omni Scientia AI — Computer Vision Platform',
+    domain: 'Computer Vision / AI',
     description:
       'Built end-to-end UI and API automation for AI-based video/image analytics. Improved regression efficiency by 40% using Generative AI workflows for test generation, data synthesis, and defect triage.',
     tags: ['Selenium', 'TestNG', 'Rest Assured', 'Postman'],
   },
   {
     title: 'Perfectus Studio — AI-Assisted QA Platform',
+    domain: 'QA Automation / AI',
     description:
       'Built a QA automation platform leveraging Generative AI for prompt-driven Selenium locator generation, API scenario creation, edge-case discovery, and intelligent debugging workflows.',
     tags: ['Generative AI', 'Prompt Engineering', 'Playwright'],
   },
   {
     title: 'Connected Care — Healthcare Platform',
+    domain: 'Healthcare',
     description:
       'Automated appointment scheduling, patient-doctor communication, and medical records validation. Achieved 45% reduction in manual testing effort with full cross-browser coverage.',
     tags: ['Playwright', 'Java', 'AI Log Analysis'],
   },
   {
     title: 'CU Club — Community-First Social Platform',
+    domain: 'Social / Community',
     description:
       'End-to-end QA coverage for a bilingual (English/Hindi) community platform featuring 300+ clubs across 19 categories, covering mobile journeys, APIs, and personalized feeds.',
     tags: ['Appium', 'Java', 'API & Mobile QA'],
   },
   {
     title: 'Insurance App',
+    domain: 'Insurance',
     description:
       'Built a BDD automation framework for insurance workflows, increasing regression coverage by 50% across policy and claims journeys.',
     tags: ['Selenium', 'Cucumber BDD', 'TestNG'],
   },
   {
     title: 'CRM Insider',
+    domain: 'CRM / Enterprise',
     description:
       'Automated CRM workflows across customer, stock, and sales modules, achieving a 30% improvement in defect detection via UI and API validation.',
     tags: ['Selenium', 'Rest Assured', 'TestNG'],
@@ -148,6 +154,14 @@ export default function App() {
                 >
                   View Projects
                   <ArrowRight className="h-4 w-4" />
+                </a>
+                <a
+                  href="./Shiba_Shankar_Mohapatra_Resume.pdf"
+                  download
+                  className="inline-flex items-center gap-2 rounded-lg border border-slate-700 bg-slate-900 px-5 py-3 text-sm font-semibold text-slate-200 transition hover:border-slate-600 hover:bg-slate-800"
+                >
+                  <Download className="h-4 w-4" />
+                  Download Resume
                 </a>
                 <a
                   href="#contact"
@@ -228,7 +242,10 @@ export default function App() {
                 className="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/50 p-6 transition hover:border-slate-700 hover:bg-slate-900"
               >
                 <div>
-                  <h3 className="text-lg font-semibold text-white">{project.title}</h3>
+                  <span className="inline-block rounded-full border border-indigo-500/30 bg-indigo-500/10 px-2.5 py-0.5 text-xs font-medium text-indigo-300">
+                    {project.domain}
+                  </span>
+                  <h3 className="mt-3 text-lg font-semibold text-white">{project.title}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-slate-400">{project.description}</p>
                 </div>
                 <div className="mt-5 flex flex-wrap gap-2">
