@@ -12,11 +12,15 @@ export default function Hero({ dark }) {
           </div>
 
           <h1 className="mt-6 text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
-            {PROFILE.role.split('|')[0].trim()}{' '}
+            Shiba Shankar{' '}
             <span className="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
-              | SDET
+              Mohapatra
             </span>
           </h1>
+
+          <p className="mt-3 text-lg font-semibold text-cyan-400 sm:text-xl">
+            {PROFILE.role}
+          </p>
 
           <p className={`mt-5 max-w-2xl text-base leading-relaxed sm:text-lg ${dark ? 'text-slate-300' : 'text-slate-600'}`}>
             {PROFILE.tagline}
