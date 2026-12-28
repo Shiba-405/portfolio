@@ -11,16 +11,10 @@ export const PROFILE = {
   certification: 'SeU Certified Selenium Engineer with Java',
   education: 'B. Tech, Mechanical Engineering — Biju Patnaik University of Technology (2016)',
   heroHighlights: [
-    '5+ Years QA Experience',
-    '4+ Years Automation',
-    'Java Automation',
-    'Selenium WebDriver',
-    'Playwright',
-    'Appium',
-    'REST Assured',
-    'API Testing',
-    'AI-Driven Testing',
-    'Computer Vision Testing',
+    'Selenium & Playwright',
+    'Java & API Automation',
+    'Appium Mobile QA',
+    'AI & Computer Vision QA',
   ],
 }
 
@@ -100,11 +94,22 @@ export const SKILL_CATEGORIES = [
 export const PROJECTS = [
   {
     id: 'omniscientia',
+    flagship: true,
     title: 'OmniScientia – Computer Vision Product Testing',
     domain: 'Computer Vision / AI',
     summary:
-      'End-to-end QA testing and automation for an AI-powered Computer Vision platform covering video/image analytics, detection models, and reporting.',
+      'Flagship QA & model benchmarking for an AI-powered Computer Vision platform across Face Recognition, ANPR, Intrusion Detection, and Crowd Management.',
     stack: ['Selenium', 'TestNG', 'REST Assured', 'Postman', 'Generative AI'],
+    cvDimensions: [
+      'Face Recognition',
+      'ANPR',
+      'Intrusion Detection',
+      'Crowd Management',
+      'Lighting & Low-Light',
+      'Camera Distance',
+      'Motion Blur & Occlusion',
+      'Precision / Recall / F1-Score',
+    ],
     caseStudy: {
       overview:
         'Comprehensive quality engineering for an AI-powered Computer Vision analytics platform.',
@@ -339,13 +344,9 @@ export const EXPERIENCE = [
     company: 'CodeElan Technologies Pvt. Ltd.',
     period: 'Oct 2024 – Present',
     highlights: [
-      'Architected scalable POM-based Selenium framework with Jenkins CI/CD, parallel execution, and reporting dashboards — reducing test maintenance by 40%.',
-      'Leveraged Generative AI to auto-generate automation scripts, edge-case scenarios, and reusable test utilities.',
-      'Prompt-engineered AI debugging workflows for log analysis and failure pattern recognition, reducing root-cause identification time by 35%.',
-      'Synthesized intelligent test data (boundary, negative, equivalence) via prompt-driven workflows, boosting API and UI validation coverage by 30% using Rest Assured.',
-      'Automated "Connected Care" healthcare platform using Playwright + Java, cutting manual testing effort by 45% with improved cross-browser stability.',
-      'Performed functional, regression, and end-to-end testing of a bilingual (English/Hindi) community platform and developed Appium + Java mobile automation scripts.',
-      'Mentored junior QA engineers on framework design, automation best practices, and AI-assisted debugging.',
+      'Architected scalable POM-based Selenium & Playwright frameworks with Jenkins CI/CD and parallel execution — reducing test maintenance by 40% and manual effort by 45%.',
+      'Prompt-engineered AI debugging and test-data workflows, cutting root-cause identification time by 35% and boosting API/UI validation coverage by 30%.',
+      'Led functional, API, Appium mobile, and Computer Vision QA while mentoring junior QA engineers.',
     ],
   },
   {

@@ -1,16 +1,27 @@
-# React + Vite
+# Shiba Shankar Mohapatra — Senior QA Automation Engineer | SDET Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Live site: **https://shiba-405.github.io/portfolio/**
 
-Currently, two official plugins are available:
+A modern, responsive engineering portfolio built with **React**, **Vite**, and **Tailwind CSS 4**, showcasing automation framework architecture, AI-driven quality engineering, and Computer Vision product testing.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Highlights
+- **Split-Screen Hero & Theme Switcher**: Dark/light mode toggle, profile photo, 4 core expertise areas, and direct résumé download.
+- **Flagship Case Studies**: Expandable QA case studies for **OmniScientia (Computer Vision)**, **Connected Care (Playwright)**, **Mobile Automation (Appium)**, **API Automation (REST Assured)**, and **AI-Powered QA Automation**.
+- **Interactive Automation Architecture**: Vertical layer diagrams for Selenium + Java + TestNG + Maven, Playwright, Appium, and REST Assured.
+- **AI-Driven Quality Engineering**: Human-in-the-loop QA workflow (`Requirement → Test Cases → Human Review → BDD → Automation → Execution → Reporting`).
+- **Career Timeline**: Chronological experience from Bectron Technology to CodeElan Technologies Pvt. Ltd.
 
-## React Compiler
+## Local Development
+```bash
+npm install
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Build & Lint
+```bash
+npm run lint
+npm run build
+```
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Deployment
+Automatically deployed to **GitHub Pages** on every push to `main` via `.github/workflows/deploy.yml`.

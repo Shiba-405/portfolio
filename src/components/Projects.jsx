@@ -66,9 +66,9 @@ export default function Projects({ dark }) {
                       <span className="inline-block rounded-full border border-cyan-500/30 bg-cyan-500/10 px-2.5 py-0.5 text-xs font-medium text-cyan-400">
                         {project.domain}
                       </span>
-                      {isFeatured && (
+                      {project.flagship && (
                         <span className="inline-block rounded-full bg-blue-500/15 px-2.5 py-0.5 text-xs font-semibold text-blue-400">
-                          Featured Case Study
+                          Flagship Case Study
                         </span>
                       )}
                     </div>
@@ -152,9 +152,30 @@ export default function Projects({ dark }) {
                           dark ? 'border-cyan-500/30 bg-cyan-500/5' : 'border-cyan-200 bg-cyan-50'
                         }`}
                       >
-                        <span className="font-semibold text-cyan-400">Measurable Impact: </span>
+                        <span className="font-semibold text-cyan-400">Outcome &amp; Impact: </span>
                         <span className={dark ? 'text-slate-200' : 'text-slate-800'}>{cs.impact}</span>
                       </div>
+                      {project.cvDimensions && (
+                        <div>
+                          <h4 className="text-xs font-semibold uppercase tracking-wider text-cyan-400">
+                            Computer Vision Testing Dimensions
+                          </h4>
+                          <div className="mt-2 flex flex-wrap gap-1.5">
+                            {project.cvDimensions.map((dim) => (
+                              <span
+                                key={dim}
+                                className={`rounded-md border px-2 py-1 text-xs font-medium ${
+                                  dark
+                                    ? 'border-cyan-500/30 bg-slate-950 text-cyan-300'
+                                    : 'border-cyan-200 bg-cyan-50 text-cyan-800'
+                                }`}
+                              >
+                                {dim}
+                              </span>
+                            ))}
+                          </div>
+                        </div>
+                      )}
                     </div>
                   </div>
                 </div>

@@ -3,9 +3,10 @@ import { Cpu, ArrowRight, Eye } from 'lucide-react'
 import { AI_WORKFLOW_STEPS } from '../data/portfolioData'
 
 const PIPELINE_STAGES = [
-  'Requirement Analysis',
-  'Test-Case Generation',
-  'BDD Conversion',
+  'Requirement',
+  'Test Cases',
+  'Human Review',
+  'BDD',
   'Automation',
   'Execution',
   'Reporting',
