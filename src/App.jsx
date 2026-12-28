@@ -114,7 +114,7 @@ export default function App() {
         <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
           <a href="#" className="flex items-center gap-2 text-lg font-bold tracking-tight text-white">
             <Code2 className="h-5 w-5 text-indigo-400" />
-            <span>Shiba Mohapatra</span>
+            <span>Shiba Shankar Mohapatra</span>
           </a>
           <nav className="hidden gap-8 text-sm font-medium text-slate-300 sm:flex">
             <a href="#about" className="transition hover:text-white">About</a>
