@@ -1,4 +1,4 @@
-import { Mail, Phone, Terminal, Download } from 'lucide-react'
+import { Mail, Phone, Terminal, Download, Globe } from 'lucide-react'
 import { PROFILE } from '../data/portfolioData'
 
 export default function Contact({ dark }) {
@@ -38,6 +38,19 @@ export default function Contact({ dark }) {
           >
             <Phone className="h-4 w-4" />
             {PROFILE.phone}
+          </a>
+          <a
+            href={PROFILE.linkedin}
+            target="_blank"
+            rel="noreferrer"
+            className={`inline-flex items-center gap-2 rounded-lg border px-5 py-3 text-sm font-semibold transition ${
+              dark
+                ? 'border-slate-700 bg-slate-900 text-slate-200 hover:border-slate-600 hover:bg-slate-800'
+                : 'border-slate-300 bg-white text-slate-800 hover:bg-slate-50'
+            }`}
+          >
+            <Globe className="h-4 w-4" />
+            LinkedIn
           </a>
           <a
             href={PROFILE.github}

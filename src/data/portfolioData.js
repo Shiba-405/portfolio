@@ -8,6 +8,7 @@ export const PROFILE = {
   email: 'shibasm54@gmail.com',
   phone: '+91-7008355172',
   github: 'https://github.com/Shiba-405',
+  linkedin: 'https://www.linkedin.com/in/shiba54/',
   resumeUrl: './Shiba_Shankar_Mohapatra_Resume.pdf',
   certification: 'SeU Certified Selenium Engineer with Java',
   education: 'B. Tech, Mechanical Engineering — Biju Patnaik University of Technology (2016)',
@@ -187,8 +188,8 @@ export const PROJECTS = [
     title: 'CRM Insider & Insurance App',
     domain: 'CRM & Insurance',
     summary:
-      'Java + REST Assured API automation framework with reusable request specifications, schema validation, and parallel execution.',
-    stack: ['Java', 'REST Assured', 'TestNG', 'Maven', 'JSON'],
+      'Selenium + Cucumber BDD framework for Insurance App workflows and Java + REST Assured API automation for CRM Insider.',
+    stack: ['Java', 'Selenium', 'Cucumber BDD', 'REST Assured', 'TestNG', 'Maven'],
     caseStudy: {
       overview:
         'Modular API test automation framework supporting positive, negative, and contract validation.',

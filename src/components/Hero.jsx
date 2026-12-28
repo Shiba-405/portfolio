@@ -1,4 +1,4 @@
-import { ArrowRight, Download, Mail, Terminal, Sparkles, ShieldCheck } from 'lucide-react'
+import { ArrowRight, Download, Mail, Terminal, Sparkles, ShieldCheck, Globe } from 'lucide-react'
 import { PROFILE } from '../data/portfolioData'
 
 export default function Hero({ dark }) {
@@ -68,6 +68,20 @@ export default function Hero({ dark }) {
             >
               <Mail className="h-4 w-4" />
               Contact Me
+            </a>
+            <a
+              href={PROFILE.linkedin}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="LinkedIn profile"
+              className={`inline-flex items-center gap-2 rounded-lg border px-4 py-3 text-sm font-medium transition ${
+                dark
+                  ? 'border-slate-800 bg-slate-900/60 text-slate-300 hover:border-slate-700 hover:text-white'
+                  : 'border-slate-200 bg-slate-100 text-slate-700 hover:bg-slate-200'
+              }`}
+            >
+              <Globe className="h-4 w-4" />
+              LinkedIn
             </a>
             <a
               href={PROFILE.github}
