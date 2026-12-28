@@ -68,10 +68,16 @@ const PROJECTS = [
     tags: ['Appium', 'Java', 'API & Mobile QA'],
   },
   {
-    title: 'Insurance App & CRM Insider',
+    title: 'Insurance App',
     description:
-      'BDD framework for insurance workflows (+50% regression coverage) and CRM automation across customer, stock, and sales modules with +30% defect detection improvement.',
-    tags: ['Selenium', 'Cucumber BDD', 'Rest Assured', 'TestNG'],
+      'Built a BDD automation framework for insurance workflows, increasing regression coverage by 50% across policy and claims journeys.',
+    tags: ['Selenium', 'Cucumber BDD', 'TestNG'],
+  },
+  {
+    title: 'CRM Insider',
+    description:
+      'Automated CRM workflows across customer, stock, and sales modules, achieving a 30% improvement in defect detection via UI and API validation.',
+    tags: ['Selenium', 'Rest Assured', 'TestNG'],
   },
 ]
 
