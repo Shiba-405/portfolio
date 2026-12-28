@@ -351,9 +351,14 @@ export const EXPERIENCE = [
     company: 'CodeElan Technologies Pvt. Ltd.',
     period: 'Oct 2024 – Present',
     highlights: [
-      'Architected scalable POM-based Selenium & Playwright frameworks with Jenkins CI/CD and parallel execution — reducing test maintenance by 40% and manual effort by 45%.',
-      'Prompt-engineered AI debugging and test-data workflows, cutting root-cause identification time by 35% and boosting API/UI validation coverage by 30%.',
-      'Led functional, API, Appium mobile, and Computer Vision QA while mentoring junior QA engineers.',
+      'Designed and enhanced scalable, modular automation frameworks using Selenium WebDriver, Playwright (Java), Page Object Model (POM), TestNG and reusable components.',
+      'Implemented parallel test execution and integrated automation suites with Jenkins CI/CD pipelines to improve regression efficiency and execution reliability.',
+      'Developed and maintained UI and API automation suites using Java, REST Assured and Postman, covering functional, negative, boundary and end-to-end scenarios.',
+      'Performed mobile application automation using Appium, including Android UI validation, locator strategies, gestures and device-specific test scenarios.',
+      'Led quality validation for OmniScientia, an AI-powered Computer Vision platform, testing Face Recognition, ANPR, Intrusion Detection, Crowd Management, Vehicle Detection, and Heatmaps & Analytics.',
+      'Validated Computer Vision model outputs against manually verified reference data, annotated datasets and actual video footage, investigating false positives, missed detections and environmental variations.',
+      'Applied AI-assisted QA workflows for test-case generation, BDD scenario creation, locator suggestions, test-data preparation and debugging, while independently validating generated outputs.',
+      'Collaborated with developers and cross-functional teams on defect analysis, root-cause investigation, regression testing and release quality; supported junior QA engineers through technical guidance.',
     ],
   },
   {
