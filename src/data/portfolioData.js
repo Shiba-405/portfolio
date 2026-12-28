@@ -184,12 +184,37 @@ export const PROJECTS = [
     },
   },
   {
-    id: 'api-automation',
-    title: 'CRM Insider & Insurance App',
-    domain: 'CRM & Insurance',
+    id: 'insurance-app',
+    title: 'Insurance App',
+    domain: 'Insurance',
     summary:
-      'Selenium + Cucumber BDD framework for Insurance App workflows and Java + REST Assured API automation for CRM Insider.',
-    stack: ['Java', 'Selenium', 'Cucumber BDD', 'REST Assured', 'TestNG', 'Maven'],
+      'Selenium + Cucumber BDD automation framework for insurance policy and claims workflows, increasing regression coverage by 50%.',
+    stack: ['Java', 'Selenium', 'Cucumber BDD', 'TestNG'],
+    caseStudy: {
+      overview:
+        'BDD test automation framework for end-to-end insurance policy and claims workflows.',
+      businessProblem:
+        'Complex multi-step insurance workflows required readable, maintainable regression coverage.',
+      responsibilities: [
+        'Built Cucumber BDD feature files, step definitions, and reusable Selenium Page Objects.',
+        'Automated policy issuance, endorsements, and claims validation journeys.',
+      ],
+      strategy:
+        'Behavior-Driven Development (BDD) with Gherkin scenarios for clear business-readable test coverage.',
+      challenges:
+        'Keeping step definitions modular and avoiding duplication across similar policy flows.',
+      solutions:
+        'Designed shared POM components and parameterized Cucumber scenario outlines.',
+      impact: 'Increased regression coverage by 50% across insurance workflows.',
+    },
+  },
+  {
+    id: 'crm-insider',
+    title: 'CRM Insider',
+    domain: 'CRM / Enterprise',
+    summary:
+      'Java + REST Assured API & UI automation framework across customer, stock, and sales modules with reusable request specifications and schema validation.',
+    stack: ['Java', 'REST Assured', 'TestNG', 'Maven', 'JSON'],
     caseStudy: {
       overview:
         'Modular API test automation framework supporting positive, negative, and contract validation.',
