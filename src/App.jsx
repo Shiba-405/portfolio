@@ -10,6 +10,7 @@ import AiQualityEngineering from './components/AiQualityEngineering'
 import Experience from './components/Experience'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
+import ScrollToTop from './components/ScrollToTop'
 
 export default function App() {
   const [dark, setDark] = useState(true)
@@ -33,6 +34,7 @@ export default function App() {
         <Contact dark={dark} />
       </main>
       <Footer dark={dark} />
+      <ScrollToTop dark={dark} />
     </div>
   )
 }
