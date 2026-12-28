@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ChevronDown, ChevronUp, Eye, HeartPulse, Smartphone, Globe, Cpu } from 'lucide-react'
+import { ChevronDown, ChevronUp, Eye, HeartPulse, Smartphone, Globe, Cpu, Image, Video } from 'lucide-react'
 import { PROJECTS } from '../data/portfolioData'
 
 const PROJECT_ICONS = {
@@ -21,21 +21,20 @@ export default function Projects({ dark }) {
     <section id="projects" className={`border-t py-16 ${dark ? 'border-slate-800/80' : 'border-slate-200'}`}>
       <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">Featured Projects</h2>
       <p className={`mt-2 text-sm ${dark ? 'text-slate-400' : 'text-slate-600'}`}>
-        Select any project to expand its QA architecture, technical challenges, and measurable impact.
+        Select any project to expand its QA approach, technical challenges, and engineering outcomes.
       </p>
 
       <div className="mt-8 space-y-5">
-        {PROJECTS.map((project, index) => {
+        {PROJECTS.map((project) => {
           const isOpen = expandedId === project.id
           const cs = project.caseStudy
           const Icon = PROJECT_ICONS[project.id] || Cpu
-          const isFeatured = index === 0
 
           return (
             <article
               key={project.id}
               className={`rounded-2xl border transition ${
-                isFeatured
+                project.flagship
                   ? dark
                     ? 'border-cyan-500/40 bg-slate-900/70 shadow-lg shadow-cyan-500/5'
                     : 'border-cyan-500/50 bg-white shadow-md'
@@ -104,80 +103,150 @@ export default function Projects({ dark }) {
                   id={`case-study-${project.id}`}
                   className={`border-t px-6 py-6 text-sm ${dark ? 'border-slate-800/80' : 'border-slate-200'}`}
                 >
-                  <div className="grid gap-6 md:grid-cols-2">
-                    <div className="space-y-4">
+                  {project.flagship ? (
+                    <div className="space-y-6">
                       <div>
                         <h4 className="text-xs font-semibold uppercase tracking-wider text-cyan-400">
-                          Overview &amp; Business Problem
+                          1. Project Overview
                         </h4>
                         <p className={`mt-1.5 leading-relaxed ${dark ? 'text-slate-300' : 'text-slate-600'}`}>
-                          {cs.overview} {cs.businessProblem}
+                          {cs.overview}
                         </p>
                       </div>
 
                       <div>
                         <h4 className="text-xs font-semibold uppercase tracking-wider text-cyan-400">
-                          My Responsibilities
+                          2. Modules Tested
                         </h4>
-                        <ul className={`mt-1.5 list-disc space-y-1.5 pl-5 ${dark ? 'text-slate-300' : 'text-slate-600'}`}>
-                          {cs.responsibilities.map((r) => (
-                            <li key={r}>{r}</li>
+                        <div className="mt-2.5 flex flex-wrap gap-2">
+                          {project.modulesTested.map((mod) => (
+                            <span
+                              key={mod}
+                              className={`rounded-lg border px-3 py-1.5 text-xs font-medium ${
+                                dark
+                                  ? 'border-cyan-500/30 bg-slate-950 text-cyan-300'
+                                  : 'border-cyan-200 bg-cyan-50 text-cyan-800'
+                              }`}
+                            >
+                              {mod}
+                            </span>
                           ))}
-                        </ul>
+                        </div>
                       </div>
-                    </div>
 
-                    <div className="space-y-4">
-                      <div>
-                        <h4 className="text-xs font-semibold uppercase tracking-wider text-cyan-400">
-                          Approach &amp; Testing Strategy
-                        </h4>
-                        <p className={`mt-1.5 leading-relaxed ${dark ? 'text-slate-300' : 'text-slate-600'}`}>
-                          {cs.strategy}
-                        </p>
-                      </div>
-                      <div>
-                        <h4 className="text-xs font-semibold uppercase tracking-wider text-cyan-400">
-                          Technical Challenges &amp; Solution
-                        </h4>
-                        <p className={`mt-1.5 leading-relaxed ${dark ? 'text-slate-300' : 'text-slate-600'}`}>
-                          <strong className={dark ? 'text-slate-200' : 'text-slate-800'}>Challenge:</strong> {cs.challenges}
-                        </p>
-                        <p className={`mt-1.5 leading-relaxed ${dark ? 'text-slate-300' : 'text-slate-600'}`}>
-                          <strong className={dark ? 'text-slate-200' : 'text-slate-800'}>Solution:</strong> {cs.solutions}
-                        </p>
-                      </div>
-                      <div
-                        className={`rounded-xl border p-4 ${
-                          dark ? 'border-cyan-500/30 bg-cyan-500/5' : 'border-cyan-200 bg-cyan-50'
-                        }`}
-                      >
-                        <span className="font-semibold text-cyan-400">Outcome &amp; Impact: </span>
-                        <span className={dark ? 'text-slate-200' : 'text-slate-800'}>{cs.impact}</span>
-                      </div>
-                      {project.cvDimensions && (
+                      <div className="grid gap-6 md:grid-cols-2">
                         <div>
                           <h4 className="text-xs font-semibold uppercase tracking-wider text-cyan-400">
-                            Computer Vision Testing Dimensions
+                            3. Testing Approach
                           </h4>
-                          <div className="mt-2 flex flex-wrap gap-1.5">
-                            {project.cvDimensions.map((dim) => (
-                              <span
-                                key={dim}
-                                className={`rounded-md border px-2 py-1 text-xs font-medium ${
-                                  dark
-                                    ? 'border-cyan-500/30 bg-slate-950 text-cyan-300'
-                                    : 'border-cyan-200 bg-cyan-50 text-cyan-800'
-                                }`}
-                              >
-                                {dim}
-                              </span>
+                          <ul className={`mt-2 list-disc space-y-1.5 pl-5 ${dark ? 'text-slate-300' : 'text-slate-600'}`}>
+                            {cs.testingApproach.map((item) => (
+                              <li key={item}>{item}</li>
                             ))}
+                          </ul>
+                          <p className={`mt-3 text-xs font-semibold ${dark ? 'text-slate-200' : 'text-slate-800'}`}>
+                            AI Model Validation Methods:
+                          </p>
+                          <ul className={`mt-1.5 list-disc space-y-1 pl-5 text-xs ${dark ? 'text-slate-400' : 'text-slate-600'}`}>
+                            {project.validationMethods.map((m) => (
+                              <li key={m}>{m}</li>
+                            ))}
+                          </ul>
+                        </div>
+
+                        <div>
+                          <h4 className="text-xs font-semibold uppercase tracking-wider text-cyan-400">
+                            4. Key Challenges
+                          </h4>
+                          <ul className={`mt-2 list-disc space-y-1.5 pl-5 ${dark ? 'text-slate-300' : 'text-slate-600'}`}>
+                            {cs.challenges.map((ch) => (
+                              <li key={ch}>{ch}</li>
+                            ))}
+                          </ul>
+                        </div>
+                      </div>
+
+                      <div>
+                        <h4 className="text-xs font-semibold uppercase tracking-wider text-cyan-400">
+                          5. Evidence Gallery
+                        </h4>
+                        <div className="mt-2.5 grid gap-4 sm:grid-cols-2">
+                          <div
+                            className={`flex flex-col items-center justify-center rounded-xl border border-dashed p-6 text-center ${
+                              dark ? 'border-slate-700 bg-slate-950/60 text-slate-400' : 'border-slate-300 bg-slate-50 text-slate-500'
+                            }`}
+                          >
+                            <Image className="h-6 w-6 text-cyan-400" />
+                            <p className="mt-2 text-xs font-medium">Screenshot Gallery Placeholder</p>
+                            <p className="mt-1 text-xs opacity-80">Awaiting approved, anonymized product screenshots.</p>
+                          </div>
+                          <div
+                            className={`flex flex-col items-center justify-center rounded-xl border border-dashed p-6 text-center ${
+                              dark ? 'border-slate-700 bg-slate-950/60 text-slate-400' : 'border-slate-300 bg-slate-50 text-slate-500'
+                            }`}
+                          >
+                            <Video className="h-6 w-6 text-cyan-400" />
+                            <p className="mt-2 text-xs font-medium">Demo Video Placeholder</p>
+                            <p className="mt-1 text-xs opacity-80">Awaiting approved, non-confidential demo footage.</p>
                           </div>
                         </div>
-                      )}
+                      </div>
                     </div>
-                  </div>
+                  ) : (
+                    <div className="grid gap-6 md:grid-cols-2">
+                      <div className="space-y-4">
+                        <div>
+                          <h4 className="text-xs font-semibold uppercase tracking-wider text-cyan-400">
+                            Overview &amp; Business Problem
+                          </h4>
+                          <p className={`mt-1.5 leading-relaxed ${dark ? 'text-slate-300' : 'text-slate-600'}`}>
+                            {cs.overview} {cs.businessProblem}
+                          </p>
+                        </div>
+
+                        <div>
+                          <h4 className="text-xs font-semibold uppercase tracking-wider text-cyan-400">
+                            My Contribution
+                          </h4>
+                          <ul className={`mt-1.5 list-disc space-y-1.5 pl-5 ${dark ? 'text-slate-300' : 'text-slate-600'}`}>
+                            {cs.responsibilities.map((r) => (
+                              <li key={r}>{r}</li>
+                            ))}
+                          </ul>
+                        </div>
+                      </div>
+
+                      <div className="space-y-4">
+                        <div>
+                          <h4 className="text-xs font-semibold uppercase tracking-wider text-cyan-400">
+                            Testing Approach
+                          </h4>
+                          <p className={`mt-1.5 leading-relaxed ${dark ? 'text-slate-300' : 'text-slate-600'}`}>
+                            {cs.strategy}
+                          </p>
+                        </div>
+                        <div>
+                          <h4 className="text-xs font-semibold uppercase tracking-wider text-cyan-400">
+                            Key Challenges &amp; Solution
+                          </h4>
+                          <p className={`mt-1.5 leading-relaxed ${dark ? 'text-slate-300' : 'text-slate-600'}`}>
+                            <strong className={dark ? 'text-slate-200' : 'text-slate-800'}>Challenge:</strong> {cs.challenges}
+                          </p>
+                          <p className={`mt-1.5 leading-relaxed ${dark ? 'text-slate-300' : 'text-slate-600'}`}>
+                            <strong className={dark ? 'text-slate-200' : 'text-slate-800'}>Solution:</strong> {cs.solutions}
+                          </p>
+                        </div>
+                        <div
+                          className={`rounded-xl border p-4 ${
+                            dark ? 'border-cyan-500/30 bg-cyan-500/5' : 'border-cyan-200 bg-cyan-50'
+                          }`}
+                        >
+                          <span className="font-semibold text-cyan-400">Outcome: </span>
+                          <span className={dark ? 'text-slate-200' : 'text-slate-800'}>{cs.impact}</span>
+                        </div>
+                      </div>
+                    </div>
+                  )}
                 </div>
               )}
             </article>

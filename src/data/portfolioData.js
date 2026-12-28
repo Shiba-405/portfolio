@@ -1,8 +1,9 @@
 export const PROFILE = {
   name: 'Shiba Shankar Mohapatra',
   role: 'Senior QA Automation Engineer | SDET',
+  headline: 'Engineering Quality Through Automation and AI',
   tagline:
-    'Building reliable software through intelligent automation, scalable test frameworks, and AI-driven quality engineering.',
+    'Senior QA Automation Engineer specializing in Java-based automation, web and mobile testing, API validation, and AI-driven quality engineering.',
   location: 'Jaipur, India',
   email: 'shibasm54@gmail.com',
   phone: '+91-7008355172',
@@ -95,38 +96,39 @@ export const PROJECTS = [
   {
     id: 'omniscientia',
     flagship: true,
-    title: 'OmniScientia – Computer Vision Product Testing',
+    title: 'OmniScientia – AI-Powered Computer Vision Platform',
     domain: 'Computer Vision / AI',
     summary:
-      'Flagship QA & model benchmarking for an AI-powered Computer Vision platform across Face Recognition, ANPR, Intrusion Detection, and Crowd Management.',
-    stack: ['Selenium', 'TestNG', 'REST Assured', 'Postman', 'Generative AI'],
-    cvDimensions: [
+      'End-to-end manual testing, automation, and AI model validation for an AI-powered Computer Vision analytics platform.',
+    stack: ['Selenium', 'TestNG', 'REST Assured', 'Postman', 'AI Model Validation'],
+    modulesTested: [
       'Face Recognition',
       'ANPR',
       'Intrusion Detection',
       'Crowd Management',
-      'Lighting & Low-Light',
-      'Camera Distance',
-      'Motion Blur & Occlusion',
-      'Precision / Recall / F1-Score',
+      'Vehicle Detection',
+      'Heatmaps and Analytics',
+    ],
+    validationMethods: [
+      'Comparing model outputs against manually verified reference data.',
+      'Validating results against annotated datasets and ground-truth labels.',
+      'Comparing AI outputs against actual video footage and expected behavior.',
     ],
     caseStudy: {
       overview:
-        'Comprehensive quality engineering for an AI-powered Computer Vision analytics platform.',
-      businessProblem:
-        'Computer vision models in production face real-world edge cases—low light, motion blur, camera angles, and occlusions—that standard functional tests miss.',
-      responsibilities: [
-        'Tested Face Recognition, Intrusion Detection, ANPR, Crowd Management, Vehicle/Object Detection, PPE Detection, and Analytics modules.',
-        'Built end-to-end UI and API automation suites using Selenium, TestNG, REST Assured, and Postman.',
-        'Evaluated model accuracy, false-positive/false-negative rates, and evidence validation workflows.',
+        'Quality validation of an AI-powered Computer Vision platform processing real-time and recorded video feeds across security, traffic, and crowd analytics.',
+      testingApproach: [
+        'Manual Testing: Exploratory and scenario validation across varied camera feeds.',
+        'Automation Testing: UI and API regression suites using Selenium, TestNG, REST Assured, and Postman.',
+        'AI Model Validation: Benchmarking detection outputs against ground truth and video footage.',
       ],
-      strategy:
-        'Combined functional UI/API automation with structured model accuracy benchmarking across varied lighting, distance, and image quality conditions.',
-      challenges:
-        'Validating non-deterministic AI detection outputs and keeping regression suites fast across frequent model updates.',
-      solutions:
-        'Designed threshold-based evidence validation checks and used Generative AI workflows for intelligent test generation, data synthesis, and defect triage.',
-      impact: 'Improved regression efficiency by 40% while strengthening detection reliability.',
+      challenges: [
+        'Lighting variations (low-light, glare, and night-time feeds)',
+        'Camera angles and object distance',
+        'False-positive and missed detections',
+        'Difficult ANPR scenarios (skewed, partial, or blurred plates)',
+        'Overlapping objects in crowded scenes',
+      ],
     },
   },
   {
@@ -157,7 +159,7 @@ export const PROJECTS = [
   },
   {
     id: 'mobile-automation',
-    title: 'Mobile Automation Framework',
+    title: 'CU Club – Community-First Social Platform',
     domain: 'Social / Mobile',
     summary:
       'Java + Appium mobile automation framework validating critical Android user journeys for a bilingual (English/Hindi) community platform.',
@@ -182,8 +184,8 @@ export const PROJECTS = [
   },
   {
     id: 'api-automation',
-    title: 'API Automation Framework',
-    domain: 'Enterprise / API',
+    title: 'CRM Insider & Insurance App',
+    domain: 'CRM & Insurance',
     summary:
       'Java + REST Assured API automation framework with reusable request specifications, schema validation, and parallel execution.',
     stack: ['Java', 'REST Assured', 'TestNG', 'Maven', 'JSON'],
@@ -207,7 +209,7 @@ export const PROJECTS = [
   },
   {
     id: 'ai-qa-automation',
-    title: 'AI-Powered QA Automation (Perfectus Studio)',
+    title: 'Perfectus Studio – AI-Assisted QA Automation Platform',
     domain: 'QA Automation / AI',
     summary:
       'AI-assisted QA automation workflows for requirement-to-test-case generation, natural-language-to-BDD conversion, locator generation, and log analysis.',
@@ -335,6 +337,11 @@ export const AI_WORKFLOW_STEPS = [
     step: '08',
     title: 'Intelligent Regression Testing',
     description: 'Accelerate log analysis, failure pattern recognition, and root-cause triage across CI/CD runs.',
+  },
+  {
+    step: '09',
+    title: 'AI-Assisted Bug Description',
+    description: 'Refine defect reports with clear reproduction steps, expected vs. actual behavior, and log context.',
   },
 ]
 

@@ -11,15 +11,12 @@ export default function Hero({ dark }) {
             <span>{PROFILE.certification}</span>
           </div>
 
-          <h1 className="mt-6 text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
-            Shiba Shankar{' '}
-            <span className="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
-              Mohapatra
-            </span>
+          <h1 className="mt-6 text-4xl font-extrabold tracking-tight sm:text-5xl">
+            {PROFILE.headline}
           </h1>
 
-          <p className="mt-3 text-lg font-semibold text-cyan-400 sm:text-xl">
-            {PROFILE.role}
+          <p className="mt-3 text-base font-semibold text-cyan-400 sm:text-lg">
+            {PROFILE.name} · {PROFILE.role}
           </p>
 
           <p className={`mt-5 max-w-2xl text-base leading-relaxed sm:text-lg ${dark ? 'text-slate-300' : 'text-slate-600'}`}>
@@ -62,6 +59,17 @@ export default function Hero({ dark }) {
               Download Résumé
             </a>
             <a
+              href="#contact"
+              className={`inline-flex items-center gap-2 rounded-lg border px-5 py-3 text-sm font-semibold transition ${
+                dark
+                  ? 'border-slate-700 bg-slate-900 text-slate-100 hover:border-cyan-500/50 hover:bg-slate-800'
+                  : 'border-slate-300 bg-white text-slate-800 hover:bg-slate-50'
+              }`}
+            >
+              <Mail className="h-4 w-4" />
+              Contact Me
+            </a>
+            <a
               href={PROFILE.github}
               target="_blank"
               rel="noreferrer"
@@ -74,18 +82,6 @@ export default function Hero({ dark }) {
             >
               <Terminal className="h-4 w-4" />
               GitHub
-            </a>
-            <a
-              href={`mailto:${PROFILE.email}`}
-              aria-label="Send email"
-              className={`inline-flex items-center gap-2 rounded-lg border px-4 py-3 text-sm font-medium transition ${
-                dark
-                  ? 'border-slate-800 bg-slate-900/60 text-slate-300 hover:border-slate-700 hover:text-white'
-                  : 'border-slate-200 bg-slate-100 text-slate-700 hover:bg-slate-200'
-              }`}
-            >
-              <Mail className="h-4 w-4" />
-              Email
             </a>
           </div>
         </div>

@@ -3,13 +3,11 @@ import { Cpu, ArrowRight, Eye } from 'lucide-react'
 import { AI_WORKFLOW_STEPS } from '../data/portfolioData'
 
 const PIPELINE_STAGES = [
-  'Requirement',
-  'Test Cases',
-  'Human Review',
-  'BDD',
-  'Automation',
-  'Execution',
-  'Reporting',
+  'Requirements',
+  'AI-assisted Test Case Generation',
+  'Automation Script Assistance',
+  'Test Execution',
+  'Result Validation',
 ]
 
 export default function AiQualityEngineering({ dark }) {
@@ -22,7 +20,7 @@ export default function AiQualityEngineering({ dark }) {
         <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">AI-Driven Quality Engineering</h2>
       </div>
       <p className={`mt-2 max-w-3xl text-sm ${dark ? 'text-slate-400' : 'text-slate-600'}`}>
-        Practical, human-in-the-loop applications of Generative AI and Computer Vision benchmarking across the QA lifecycle.
+        Practical applications of AI across the QA workflow. AI assists engineering productivity and does not replace validation by the QA engineer.
       </p>
 
       {/* Interactive QA Pipeline */}

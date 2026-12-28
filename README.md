@@ -1,17 +1,44 @@
 # Shiba Shankar Mohapatra — Senior QA Automation Engineer | SDET Portfolio
 
-Live site: **https://shiba-405.github.io/portfolio/**
+Live portfolio: **https://shiba-405.github.io/portfolio/**
 
-A modern, responsive engineering portfolio built with **React**, **Vite**, and **Tailwind CSS 4**, showcasing automation framework architecture, AI-driven quality engineering, and Computer Vision product testing.
+A modern, recruiter-focused portfolio built with **React**, **Vite**, and **Tailwind CSS 4**, highlighting QA automation framework architecture, API & mobile testing, AI-assisted quality engineering, and Computer Vision product validation.
 
-## Highlights
-- **Split-Screen Hero & Theme Switcher**: Dark/light mode toggle, profile photo, 4 core expertise areas, and direct résumé download.
-- **Flagship Case Studies**: Expandable QA case studies for **OmniScientia (Computer Vision)**, **Connected Care (Playwright)**, **Mobile Automation (Appium)**, **API Automation (REST Assured)**, and **AI-Powered QA Automation**.
-- **Interactive Automation Architecture**: Vertical layer diagrams for Selenium + Java + TestNG + Maven, Playwright, Appium, and REST Assured.
-- **AI-Driven Quality Engineering**: Human-in-the-loop QA workflow (`Requirement → Test Cases → Human Review → BDD → Automation → Execution → Reporting`).
-- **Career Timeline**: Chronological experience from Bectron Technology to CodeElan Technologies Pvt. Ltd.
+## Technology Stack
+- **Frontend**: React 19, Vite 8, Tailwind CSS 4 (`@tailwindcss/vite`)
+- **Icons**: `lucide-react`
+- **Linting**: `oxlint`
+- **Deployment**: GitHub Actions → GitHub Pages
 
-## Local Development
+## Project Structure
+```text
+├── .github/workflows/deploy.yml   # GitHub Pages CI/CD workflow
+├── public/
+│   ├── profile.jpg                # Profile photo
+│   └── Shiba_Shankar_Mohapatra_Resume.pdf
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx             # Responsive navigation + theme toggle
+│   │   ├── Hero.jsx               # Hero headline, CTAs & profile card
+│   │   ├── Achievements.jsx       # Key QA & automation metrics
+│   │   ├── About.jsx              # Professional summary
+│   │   ├── Skills.jsx             # Categorized technical skills
+│   │   ├── Projects.jsx           # Flagship OmniScientia case study & projects
+│   │   ├── Architecture.jsx       # Vertical framework architecture diagrams
+│   │   ├── AiQualityEngineering.jsx # AI-assisted QA workflow
+│   │   ├── Experience.jsx         # Vertical career timeline
+│   │   ├── Contact.jsx            # Contact CTA & résumé download
+│   │   ├── Footer.jsx             # Footer
+│   │   └── ScrollToTop.jsx        # Floating back-to-top button
+│   ├── data/
+│   │   └── portfolioData.js       # Centralized portfolio content
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+└── index.html                     # SEO & Open Graph metadata
+```
+
+## Local Setup
 ```bash
 npm install
 npm run dev
@@ -24,4 +51,4 @@ npm run build
 ```
 
 ## Deployment
-Automatically deployed to **GitHub Pages** on every push to `main` via `.github/workflows/deploy.yml`.
+Configured for **GitHub Pages** (`base: './'` in `vite.config.js`). Pushing to `main` triggers `.github/workflows/deploy.yml` to build `dist/` and deploy to **https://shiba-405.github.io/portfolio/**.
