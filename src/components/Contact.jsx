@@ -5,23 +5,25 @@ export default function Contact({ dark }) {
   return (
     <section id="contact" className={`border-t py-16 ${dark ? 'border-slate-800/80' : 'border-slate-200'}`}>
       <div
-        className={`rounded-2xl border p-8 sm:p-10 ${
+        className={`rounded-2xl border p-8 sm:p-12 ${
           dark
-            ? 'border-slate-800 bg-gradient-to-br from-slate-900 to-slate-950'
+            ? 'border-cyan-500/30 bg-gradient-to-br from-slate-900 via-slate-900 to-slate-950'
             : 'border-slate-200 bg-gradient-to-br from-slate-50 to-white'
         }`}
       >
-        <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
-          Let&apos;s Build Quality into Every Release.
-        </h2>
-        <p className={`mt-3 max-w-2xl text-sm leading-relaxed sm:text-base ${dark ? 'text-slate-400' : 'text-slate-600'}`}>
-          Open to Senior QA Automation Engineer &amp; SDET opportunities. Reach out directly via email, phone, or GitHub.
-        </p>
+        <div className="max-w-2xl">
+          <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
+            Let&apos;s Build Quality into Every Release.
+          </h2>
+          <p className={`mt-3 text-sm leading-relaxed sm:text-base ${dark ? 'text-slate-300' : 'text-slate-600'}`}>
+            Open to Senior QA Automation Engineer &amp; SDET roles. Reach out directly to discuss automation architecture, AI-driven testing, or quality engineering leadership.
+          </p>
+        </div>
 
         <div className="mt-8 flex flex-wrap gap-3">
           <a
             href={`mailto:${PROFILE.email}`}
-            className="inline-flex items-center gap-2 rounded-lg bg-cyan-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-400"
+            className="inline-flex items-center gap-2 rounded-lg bg-cyan-500 px-5 py-3 text-sm font-semibold text-slate-950 shadow-lg shadow-cyan-500/20 transition hover:bg-cyan-400"
           >
             <Mail className="h-4 w-4" />
             {PROFILE.email}

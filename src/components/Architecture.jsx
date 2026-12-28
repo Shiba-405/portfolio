@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ArrowRight, Layers } from 'lucide-react'
+import { ArrowDown, Layers } from 'lucide-react'
 import { ARCHITECTURES } from '../data/portfolioData'
 
 export default function Architecture({ dark }) {
@@ -13,7 +13,7 @@ export default function Architecture({ dark }) {
         <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">Automation Architecture</h2>
       </div>
       <p className={`mt-2 max-w-3xl text-sm ${dark ? 'text-slate-400' : 'text-slate-600'}`}>
-        Interactive blueprint of how my frameworks separate test scripts, page objects, utilities, test data, execution, reporting, and CI/CD.
+        Interactive vertical architecture diagrams showing how my frameworks separate test scripts, page objects, utilities, test data, execution, reporting, and CI/CD.
       </p>
 
       <div className="mt-6 flex flex-wrap gap-2" role="tablist" aria-label="Automation framework architectures">
@@ -42,25 +42,34 @@ export default function Architecture({ dark }) {
 
       <div
         role="tabpanel"
-        className={`mt-6 rounded-2xl border p-6 ${
+        className={`mt-6 rounded-2xl border p-6 sm:p-8 ${
           dark ? 'border-slate-800 bg-slate-900/40' : 'border-slate-200 bg-white'
         }`}
       >
-        <p className={`text-sm ${dark ? 'text-slate-300' : 'text-slate-600'}`}>{current.description}</p>
+        <p className={`text-sm font-medium ${dark ? 'text-slate-300' : 'text-slate-700'}`}>{current.description}</p>
 
-        <div className="mt-6 flex flex-wrap items-center gap-3">
+        <div className="mt-6 mx-auto max-w-2xl space-y-2">
           {current.layers.map((layer, idx) => (
-            <div key={layer.title} className="flex items-center gap-3">
+            <div key={layer.title} className="flex flex-col items-center">
               <div
-                className={`rounded-xl border px-4 py-3 ${
-                  dark ? 'border-slate-800 bg-slate-950/80' : 'border-slate-200 bg-slate-50'
+                className={`flex w-full items-center justify-between gap-4 rounded-xl border px-5 py-3.5 transition ${
+                  dark
+                    ? 'border-slate-800 bg-slate-950/80 hover:border-cyan-500/40'
+                    : 'border-slate-200 bg-slate-50 hover:border-cyan-500/50'
                 }`}
               >
-                <div className="text-xs font-semibold text-cyan-400">{layer.title}</div>
-                <div className={`mt-1 text-xs ${dark ? 'text-slate-300' : 'text-slate-700'}`}>{layer.detail}</div>
+                <div className="flex items-center gap-3">
+                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-cyan-500/15 text-xs font-bold text-cyan-400">
+                    {idx + 1}
+                  </span>
+                  <span className="text-sm font-semibold">{layer.title}</span>
+                </div>
+                <span className={`text-right text-xs sm:text-sm ${dark ? 'text-slate-400' : 'text-slate-600'}`}>
+                  {layer.detail}
+                </span>
               </div>
               {idx < current.layers.length - 1 && (
-                <ArrowRight className={`hidden h-4 w-4 shrink-0 sm:block ${dark ? 'text-slate-600' : 'text-slate-400'}`} />
+                <ArrowDown className={`my-1 h-4 w-4 ${dark ? 'text-cyan-500/60' : 'text-cyan-600/60'}`} />
               )}
             </div>
           ))}
